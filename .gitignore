@@ -88,3 +88,9 @@ coverage/
 
 # Android Profiling
 *.hprof
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+*.xcscmblueprint
